@@ -1,0 +1,55 @@
+name: todo_firebase_app
+description: A simple to-do list app with Firebase
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  #firebase dependencies
+  firebase_core: ^3.6.0
+  cloud_firestore: ^5.4.4
+
+  #ui dependencies
+  cupertino_icons: ^1.0.0
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+
+    # The following line ensures that the Material Icons font is
+    # included with your application, so that you can use the icons in
+    # the material.Icons class.
+    uses-material-design: true
+
+    # 1. Add this block to register your assets folder
+    assets:
+      - assets/images/logo.png
+  # ... (all the flutter content above)
+
+  # 1. Add this new section at the end of the file
+flutter_native_splash:
+
+    # 2. Set the background color of your splash screen
+    color: "#FFFFFF" # This is white
+
+    # 3. Point to your splash logo file
+    image: assets/images/logo.png
+
+    # 4. Configuration for the Android splash screen
+    android_12:
+      color: "#FFFFFF"
+      image: assets/images/logo.png
+
+    # 5. Configuration for the web splash screen
+
+    # Web: only supports `true` (boolean), no image/color override
+
+    web: true

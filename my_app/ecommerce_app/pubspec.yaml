@@ -1,0 +1,49 @@
+name: todo_firebase_app
+description: A simple to-do list app with Firebase
+publish_to: 'none'
+version: 1.0.0+1
+
+## 🛠️ ENVIRONMENT
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+## 📦 DEPENDENCIES
+dependencies:
+  flutter:
+    sdk: flutter
+  # Narito ang tamang bersyon ng Firebase na ginagamit mo sa baba, kaya inalis ko ang naunang entry
+  firebase_core: ^3.6.0 # Tiyakin na ito ay compatible sa iba pang Firebase packages
+  cloud_firestore: ^5.4.4
+  flutter_native_splash: ^2.4.0 # Ayusin ang format ng bersyon
+  cupertino_icons: ^1.0.8 # Inayos ang spelling: cupertino_icon -> cupertino_icons
+  intl: ^0.19.0
+
+## 🛠️ DEVELOPMENT DEPENDENCIES
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+## 🎨 FLUTTER CONFIGURATION (Assets, Fonts, etc.)
+flutter:
+  uses-material-design: true
+
+  # 1. Add this block to register your assets folder
+  assets:
+    - assets/images/logo.png
+
+## 📱 FLUTTER NATIVE SPLASH CONFIGURATION
+flutter_native_splash:
+  # 2. Set the background color of your splash screen
+  color: "#FFFFFF" # This is white
+  # 3. Point to your splash logo file
+  image: assets/images/logo.png
+
+  # 4. Configuration for the Android splash screen
+  android_12:
+    color: "#FFFFFF"
+    image: assets/images/logo.png
+
+  # 5. Configuration for the web splash screen
+  # Web: only supports `true` (boolean), no image/color override
+  web: true
